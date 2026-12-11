@@ -250,7 +250,7 @@ test('scrubs both ink wipes while a touch is held, reverses, and commits one bea
   await afterPaint()
   const strike = await page.screenshot({ path: testInfo.outputPath('held-strike.png') })
   const backgroundDuring = await page.screenshot({ clip: backgroundClip })
-  const meanDifference = await page.evaluate(async ([before, during]) => {
+  const meanDifference = (firstShot: Buffer, secondShot: Buffer) => page.evaluate(async ([before, during]) => {
     const pixels = async (data: string) => {
       const image = new Image()
       image.src = 'data:image/png;base64,' + data
@@ -264,18 +264,19 @@ test('scrubs both ink wipes while a touch is held, reverses, and commits one bea
     }
     const [first, second] = await Promise.all([pixels(before), pixels(during)])
     return first.reduce((sum, value, index) => sum + Math.abs(value - second[index]), 0) / first.length
-  }, [backgroundBefore.toString('base64'), backgroundDuring.toString('base64')])
-  expect(meanDifference).toBeLessThan(1)
+  }, [firstShot.toString('base64'), secondShot.toString('base64')])
+  expect(await meanDifference(backgroundBefore, backgroundDuring)).toBeLessThan(1)
   await expect(reader(page)).toHaveAttribute('data-ink-progress', '0.4384')
   await send('touchMove', 512)
   await expect(reader(page)).toHaveAttribute('data-ink-progress', '0.1918')
   await afterPaint()
   const rewind = await page.screenshot()
-  expect(rewind.equals(strike)).toBe(false)
+  expect(await meanDifference(rewind, strike)).toBeGreaterThan(2)
   await send('touchMove', 476)
   await expect(reader(page)).toHaveAttribute('data-ink-progress', '0.4384')
   await afterPaint()
-  expect((await page.screenshot()).equals(strike)).toBe(true)
+  // Software WebGL can composite edge pixels differently between captures.
+  expect(await meanDifference(await page.screenshot(), strike)).toBeLessThan(1)
   await send('touchMove', 530)
   await send('touchEnd')
   await atStep(page, 2)

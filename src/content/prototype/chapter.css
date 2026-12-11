@@ -1,0 +1,19 @@
+@font-face {
+  font-family: Ojuju;
+  src: url('./fonts/Ojuju-variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+[data-chapter="prototype"] {
+  --chapter-canvas: #242424;
+  --chapter-paper: #E4D3B3;
+  --chapter-dialogue-ink: #29241F;
+  --chapter-paper-grain: #B9A78B;
+  --chapter-paper-grain-opacity: 0.38;
+  --chapter-panel-gap: 0.75rem;
+  background: var(--chapter-canvas);
+  color: var(--chapter-paper);
+  font: 500 1rem / 1.25 Ojuju, sans-serif;
+}

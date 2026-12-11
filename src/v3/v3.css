@@ -1,0 +1,209 @@
+body:has(.v3-reader) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.v3-reader {
+  position: relative;
+  isolation: isolate;
+  height: 100dvh;
+  overflow: clip;
+  touch-action: pinch-zoom;
+  overscroll-behavior: none;
+  background-color: #353839;
+}
+
+.v3-reader::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url('/illustrations/crowd-background-balanced-mobile.webp') center / cover no-repeat;
+}
+
+@media (min-width: 48rem), (orientation: landscape) {
+  .v3-reader::before {
+    background-image: url('/illustrations/crowd-background-balanced-full.webp');
+  }
+}
+
+.v3-reader:focus {
+  outline: none;
+}
+
+.v3-reader:focus-visible {
+  outline: 2px solid #E4D3B3;
+  outline-offset: -2px;
+}
+
+.v3-reader .v3-gesture-scene {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  background: transparent;
+}
+
+.v3-gesture-scene:is([data-active], [data-moving]) {
+  visibility: visible;
+}
+
+.v3-stage {
+  position: relative;
+  height: 100%;
+  overflow: clip;
+  isolation: isolate;
+}
+
+.v3-stage canvas,
+.v3-stage .v3-poster {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.v3-stage .v3-poster {
+  object-fit: contain;
+}
+
+.v3-reader:not([data-mode="webgl"]) .v3-stage canvas,
+.v3-reader[data-mode="webgl"] .v3-stage .v3-poster {
+  opacity: 0;
+}
+
+.v3-stage .dialogue-bubble {
+  left: 0;
+  top: 0;
+  width: min(85%, 34rem);
+}
+
+.v3-reader :is(.dialogue-bubble, .dialogue-tail):not([data-speaking]) {
+  visibility: hidden;
+}
+
+.v3-reader .dialogue-bubble[data-speaking] .dialogue {
+  touch-action: pinch-zoom;
+}
+
+.v3-reader .v3-continuation {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  isolation: isolate;
+  background: transparent;
+}
+
+.v3-followup {
+  --shot-available-height: max(48px, 100dvh - max(195px, var(--speech-height, 0px) + 32px));
+  display: grid;
+  align-content: safe center;
+  box-sizing: border-box;
+  padding-top: max(8px, var(--dialogue-above, 0px));
+  padding-bottom: max(8px, var(--dialogue-below, 0px));
+}
+
+.v3-followup .artwork {
+  --plate-width: min(var(--layer-width), calc(min(var(--shot-available-height), 68dvh) * var(--plate-ratio)));
+  width: var(--plate-width);
+  margin-left: clamp(0px, var(--plate-mobile-center) - var(--plate-width) / 2, 100% - var(--plate-width));
+}
+
+@media (min-width: 48rem) {
+  .v3-followup .artwork {
+    --plate-width: min(var(--wide-width), calc(min(var(--shot-available-height), 72dvh) * var(--plate-ratio)));
+    margin-left: clamp(0px, var(--plate-wide-center) - var(--plate-width) / 2, 100% - var(--plate-width));
+  }
+}
+
+.v3-followup .dialogue-bubble {
+  --bubble-display-width: clamp(min(82vw, 19rem), var(--bubble-preferred-width, var(--bubble-width)), min(94vw, 39rem));
+  pointer-events: auto;
+}
+
+.v3-shot-frame {
+  position: relative;
+  overflow: clip;
+}
+
+.v3-shot-frame .illustration {
+  transform: translate(var(--shot-drift-x, 0%), var(--shot-drift-y, 0%)) scale(var(--shot-zoom, 1));
+}
+
+@media (max-width: 47.999rem) {
+  .v3-shot-frame .illustration {
+    min-height: min(var(--portrait-height, 0px), var(--shot-available-height));
+    object-fit: cover;
+    object-position: var(--portrait-anchor, 50%) center;
+  }
+}
+
+.v3-shot-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse var(--shot-spread) 95% at var(--shot-focus-x) var(--shot-focus-y),
+    transparent 15%, rgb(0 0 0 / var(--shot-shade)) 100%);
+  pointer-events: none;
+}
+
+.v3-followup[data-dialogue-above] .dialogue-bubble {
+  transform: translateY(-100%);
+}
+
+.v3-flow-canvas {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.v3-continuation[data-flow-renderer] .artwork {
+  isolation: auto;
+}
+
+.v3-continuation[data-flow-renderer] .dialogue-tail {
+  z-index: 2;
+}
+
+.v3-continuation[data-flow-renderer] .dialogue-bubble {
+  z-index: 3;
+}
+
+.v3-shot-frame[data-three-frame]::after {
+  opacity: 0;
+}
+
+.v3-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.v3-ink-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.v3-reader[data-ink-active] .v3-ink-canvas {
+  visibility: visible;
+}
+
+.v3-reader[data-ink-active] :is(.v3-scene, .v3-continuation) {
+  z-index: 2;
+}
+
+.v3-reader[data-ink-active] :is(.v3-stage canvas, .v3-poster, .v3-flow-canvas, .v3-shot-frame) {
+  visibility: hidden;
+}

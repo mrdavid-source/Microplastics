@@ -1,0 +1,102 @@
+.story-scene {
+  position: relative;
+  min-height: 100svh;
+  min-height: calc(100svh * (1 + var(--scroll-screens)));
+}
+
+.story-stage {
+  position: relative;
+  height: 100svh;
+  overflow: clip;
+  isolation: isolate;
+  background: var(--chapter-canvas);
+}
+
+.story-scene[data-sticky] .story-stage {
+  position: sticky;
+  top: 0;
+}
+
+.story-image-frame {
+  position: absolute;
+  left: var(--story-x);
+  top: var(--story-y);
+  width: var(--story-width);
+}
+
+.story-image-frame,
+.story-stage .dialogue-bubble {
+  --story-x: var(--story-mobile-x);
+  --story-y: var(--story-mobile-y);
+  --story-width: var(--story-mobile-width);
+}
+
+.story-camera {
+  position: relative;
+}
+
+.story-depth {
+  position: absolute;
+  inset: 0;
+  background: var(--chapter-paper);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.story-stage .dialogue-bubble {
+  --cue-width: min(var(--story-width), calc(100% - 16px));
+  width: var(--cue-width);
+  left: clamp(8px, var(--story-x), calc(100% - var(--cue-width) - 8px));
+  top: clamp(8px, var(--story-y), calc(100% - var(--cue-height, 0px) - 8px));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.story-stage .dialogue-tail {
+  opacity: 0;
+}
+
+@media (min-width: 48rem) {
+  .story-image-frame,
+  .story-stage .dialogue-bubble {
+    --story-x: var(--story-wide-x, var(--story-mobile-x));
+    --story-y: var(--story-wide-y, var(--story-mobile-y));
+    --story-width: var(--story-wide-width, var(--story-mobile-width));
+  }
+}
+
+.story[data-flow] .story-scene,
+.story .story-scene:not([data-sticky]) {
+  min-height: 0;
+}
+
+.story[data-flow] .story-scene .story-stage,
+.story .story-scene:not([data-sticky]) .story-stage {
+  position: relative;
+  height: auto;
+  padding-block: 8vh;
+}
+
+.story[data-flow] .story-image-frame,
+.story .story-scene:not([data-sticky]) .story-image-frame {
+  position: relative;
+  inset: auto;
+  width: min(100%, 62rem);
+  margin-inline: auto;
+}
+
+.story[data-flow] :is(.story-depth, .dialogue-tail),
+.story .story-scene:not([data-sticky]) :is(.story-depth, .dialogue-tail) {
+  display: none;
+}
+
+.story[data-flow] .story-stage .dialogue-bubble,
+.story .story-scene:not([data-sticky]) .story-stage .dialogue-bubble {
+  position: relative;
+  top: auto;
+  left: auto;
+  width: min(var(--story-width), 36rem);
+  margin: 1.25rem auto 0;
+  opacity: 1 !important;
+  pointer-events: auto;
+}

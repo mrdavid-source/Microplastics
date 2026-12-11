@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/v1", "destination": "/index.html" },
+    { "source": "/v2", "destination": "/index.html" },
+    { "source": "/v3", "destination": "/index.html" }
+  ]
+}

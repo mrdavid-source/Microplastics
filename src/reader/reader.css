@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+}
+
+.beat {
+  overflow-x: clip;
+  padding-top: var(--dialogue-above, 0px);
+  padding-bottom: calc(var(--dialogue-below, 0px) + var(--panel-gap, 0px));
+}
+
+.beat:not(:last-child) {
+  --panel-gap: max(0px, var(--beat-panel-gap, var(--chapter-panel-gap, 0px)));
+}
+
+.layer {
+  box-sizing: border-box;
+  margin: 0 0 0 var(--layer-x);
+  width: var(--layer-width);
+}
+
+.artwork {
+  position: relative;
+  isolation: isolate;
+}
+
+.illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.dialogue-bubble {
+  position: absolute;
+  box-sizing: border-box;
+  --bubble-display-width: min(var(--bubble-preferred-width, var(--bubble-width)), var(--panel-width, 100%));
+  left: clamp(var(--panel-left, 0px), var(--bubble-display-x, var(--bubble-x)),
+    calc(var(--panel-right, 100%) - var(--bubble-display-width)));
+  top: calc(var(--bubble-previous-bottom, 0px) + var(--bubble-display-y, var(--bubble-y)));
+  width: var(--bubble-display-width);
+  min-height: var(--bubble-height, 0px);
+  z-index: 1;
+}
+
+.dialogue-outline,
+.dialogue-tail {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.dialogue {
+  position: relative;
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+@media (min-width: 48rem) {
+  .layer {
+    margin-left: var(--wide-x, var(--layer-x));
+    width: var(--wide-width, var(--layer-width));
+  }
+
+  .dialogue-bubble {
+    --bubble-display-x: var(--bubble-wide-x, var(--bubble-x));
+    --bubble-preferred-width: var(--bubble-wide-width, var(--bubble-width));
+    --bubble-display-y: var(--bubble-wide-y, var(--bubble-y));
+    min-height: var(--bubble-wide-height, var(--bubble-height, 0px));
+  }
+}

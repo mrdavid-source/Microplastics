@@ -1,0 +1,18 @@
+{
+  "mobile_sam_image_encoder.onnx": {
+    "url": "https://huggingface.co/t9749/mobilesam-onnx/resolve/main/mobile_sam_image_encoder.onnx",
+    "sha256": "580f5fb648ea1062c0aabc26217aed56921985f03f0cbbd852bba81d760cc749"
+  },
+  "sam_mask_decoder_single.onnx": {
+    "url": "https://huggingface.co/t9749/mobilesam-onnx/resolve/main/sam_mask_decoder_single.onnx",
+    "sha256": "93915fc7c993ab9d59ab8c9ccd3bce37f7509c81ab4150a74abd4d2abbd8570d"
+  },
+  "depth-anything-v2-small-int8.onnx": {
+    "url": "https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/34f40a4/onnx/model_int8.onnx",
+    "sha256": "01aa7a23de3f4a0ee1a2bb9997e6918104c85a9f95dea46d27b9b3fb0c6b9001"
+  },
+  "lama-512-int8.onnx": {
+    "url": "https://huggingface.co/g-ronimo/lama/resolve/main/lama_512_int8.onnx",
+    "sha256": "cab19978adc306622fe37ef60d4a52103b99c98141d499c2a2366a7ed1255dbe"
+  }
+}

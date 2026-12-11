@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel 001 reconstruction comparison</title>
+<style>
+  body { margin: 1rem auto; max-width: 1200px; padding: 0 1rem; background: #242424; color: #fff; font: 16px system-ui; }
+  a { color: inherit; }
+  select, button { font: inherit; }
+  figure { margin: 0; }
+  figcaption { margin-bottom: .5rem; }
+  img { width: 100%; aspect-ratio: __WIDTH__ / __HEIGHT__; display: block; }
+  .methods { display: grid; gap: 1rem; margin-top: 1rem; }
+  @media (min-width: 800px) { .methods { grid-template-columns: repeat(2, 1fr); } }
+</style>
+<h1>Panel 001 reconstruction comparison</h1>
+<label>Foreground offset <select id="offset">__OPTIONS__</select></label>
+<button id="full" type="button" aria-pressed="false">Single column</button>
+<p>Use the same horizontal offset across all methods. <a href="reveal-map-100.png">100 px exposure map</a> shows leftward exposure in cyan, rightward in pink, and overlap in yellow.</p>
+<section class="methods">__METHODS__</section>
+<script>
+  const offset = document.querySelector('#offset')
+  const full = document.querySelector('#full')
+  const methods = document.querySelector('.methods')
+  offset.addEventListener('change', () => {
+    for (const image of methods.querySelectorAll('img')) image.src = image.dataset.method + '/' + offset.value + '.png'
+  })
+  full.addEventListener('click', () => {
+    const expanded = full.getAttribute('aria-pressed') === 'true'
+    methods.style.gridTemplateColumns = expanded ? '' : '1fr'
+    full.setAttribute('aria-pressed', String(!expanded))
+  })
+</script>
+</html>

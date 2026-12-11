@@ -1,0 +1,26 @@
+{
+  "beat-4": [
+    {
+      "text": "Placeholder dialogue 4.",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "wide": {
+        "x": 6.521739130434782,
+        "width": 86.95652173913044
+      }
+    }
+  ],
+  "beat-5": [
+    {
+      "text": "Placeholder dialogue 5.",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "wide": {
+        "x": 6.521739130434782,
+        "width": 86.95652173913044
+      }
+    }
+  ]
+}

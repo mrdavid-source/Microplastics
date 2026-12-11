@@ -1,0 +1,1323 @@
+{
+  "beat-1": [
+    {
+      "text": "Are you going to take care of your responsibilities? Look after your child and their mother?",
+      "x": 3,
+      "y": -125,
+      "width": 79,
+      "wide": {
+        "width": 62,
+        "y": -89
+      },
+      "tail": {
+        "base": [
+          {
+            "x": 33,
+            "y": 94
+          },
+          {
+            "x": 43,
+            "y": 94
+          }
+        ],
+        "tip": {
+          "x": 33,
+          "y": 16
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em 0.9em",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      },
+      "speaker": "M’s"
+    },
+    {
+      "text": "I need to know it's my child first.",
+      "x": 40,
+      "y": 96,
+      "width": 57,
+      "wide": {
+        "x": 57,
+        "width": 40
+      },
+      "tail": {
+        "base": [
+          {
+            "x": 48,
+            "y": 9
+          },
+          {
+            "x": 61,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 72,
+          "y": 68
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em 0.9em",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      },
+      "speaker": "OBIORA"
+    }
+  ],
+  "beat-2": [
+    {
+      "speaker": "M’s",
+      "text": "Why wouldn't it be your child? Don't piss me off, nigga.",
+      "x": 2,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 21,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 20,
+          "y": 91
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "M’s",
+      "text": "You weren't asking if it's your child when we were having sex, did you?",
+      "continuePrevious": true,
+      "x": 5,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 12,
+            "y": 9
+          },
+          {
+            "x": 20,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 16,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "M’s",
+      "text": "Now, you're bare inquisitive. Like some Nigerian, field nigga philosopher. Bare chatting, 'Low me.",
+      "continuePrevious": true,
+      "x": 2,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 12,
+            "y": 9
+          },
+          {
+            "x": 20,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 16,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-3": [
+    {
+      "speaker": "OBIORA",
+      "text": "It's not that I doubt you. To be honest, I just need to have full confirmation, but, of course, I will be there for my child.",
+      "x": 5,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 79,
+            "y": 9
+          },
+          {
+            "x": 89,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 83,
+          "y": 89
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "Children need both parents to be active and present.",
+      "continuePrevious": true,
+      "x": 8,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "Just like my art needs its father to be... present and... active.",
+      "continuePrevious": true,
+      "x": 5,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-4": [
+    {
+      "speaker": "M’s",
+      "text": "Yeah, but art is also just something that some people are good at, so they do for fun.",
+      "x": 2,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 21,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 18,
+          "y": 91
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-5": [
+    {
+      "speaker": "OBIORA",
+      "text": "To me, art is more than fun. I need it to function, or life loses its intrinsic value in a way.",
+      "x": 5,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 79,
+            "y": 9
+          },
+          {
+            "x": 89,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 87,
+          "y": 92
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "To create art is to function properly.",
+      "continuePrevious": true,
+      "x": 8,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "And anything that restricts that is an improper existence, a brutal constraint on human capability.",
+      "continuePrevious": true,
+      "x": 5,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-6": [
+    {
+      "speaker": "M’s",
+      "text": "You're an overthinker, but I love that about you. Sometimes I wonder if you have ADHD.",
+      "x": 2,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 21,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 25,
+          "y": 90
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-7": [
+    {
+      "speaker": "OBIORA",
+      "text": "ADHD is a cop-out - an underselling of what I have, but I do understand where you're coming from.",
+      "x": 5,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 79,
+            "y": 9
+          },
+          {
+            "x": 89,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 83,
+          "y": 90
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "Anyway, how far along is your pregnancy?",
+      "continuePrevious": true,
+      "x": 8,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-8": [
+    {
+      "speaker": "M’s",
+      "text": "Three nearly four months.",
+      "x": 2,
+      "y": 99,
+      "width": 72,
+      "tail": {
+        "base": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 21,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 26,
+          "y": 90
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-9": [
+    {
+      "speaker": "OBIORA",
+      "text": "Oh, congratulations.",
+      "x": 27,
+      "y": 99,
+      "width": 72,
+      "tail": {
+        "base": [
+          {
+            "x": 79,
+            "y": 9
+          },
+          {
+            "x": 89,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 91,
+          "y": 89
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-10": [
+    {
+      "speaker": "M’s",
+      "text": "Are you going to join me for appointments?",
+      "x": 2,
+      "y": 99,
+      "width": 72,
+      "tail": {
+        "base": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 21,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 13,
+          "y": 89
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-11": [
+    {
+      "speaker": "OBIORA",
+      "text": "I'll do that and more. I'll help with groceries and all that when I can.",
+      "x": 5,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 79,
+            "y": 9
+          },
+          {
+            "x": 89,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 85,
+          "y": 90
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "I'm working on a project though, so I may not always be available in person, because I'll be pitching and what not.",
+      "continuePrevious": true,
+      "x": 8,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-12": [
+    {
+      "speaker": "M’s",
+      "text": "What are you pitching?",
+      "x": 2,
+      "y": 99,
+      "width": 72,
+      "tail": {
+        "base": [
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 21,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 26,
+          "y": 90
+        },
+        "curve": [
+          {
+            "x": -1,
+            "y": 6
+          },
+          {
+            "x": 0.9,
+            "y": -3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 0 19 L 9 0 L 87 0 L 100 16 L 98 83 L 88 100 L 5 100 L 1 80 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-13": [
+    {
+      "speaker": "OBIORA",
+      "text": "With all this gentrification, road constructions, protests, fearmongering on the news,",
+      "x": 5,
+      "y": 99,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 79,
+            "y": 9
+          },
+          {
+            "x": 89,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 89,
+          "y": 90
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "the massive job layoffs, the loneliness, depression, and so much more, you just know that something big is coming,",
+      "continuePrevious": true,
+      "x": 8,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "and I can't think of a better time to take a risk, bet on myself, put myself, my art and entrepreneurial drive out there -",
+      "continuePrevious": true,
+      "x": 5,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    },
+    {
+      "speaker": "OBIORA",
+      "text": "to see the power of human imagination and determination.",
+      "continuePrevious": true,
+      "x": 8,
+      "y": 9,
+      "width": 94,
+      "tail": {
+        "base": [
+          {
+            "x": 80,
+            "y": 9
+          },
+          {
+            "x": 88,
+            "y": 9
+          }
+        ],
+        "tip": {
+          "x": 84,
+          "y": 94
+        },
+        "curve": [
+          {
+            "x": -1.2,
+            "y": -1
+          },
+          {
+            "x": 1.25,
+            "y": 3
+          }
+        ],
+        "fill": "var(--chapter-paper)"
+      },
+      "geometry": {
+        "path": "M 6 0 L 93 0 L 100 24 L 98 89 L 86 100 L 0 100 L 1 22 Z",
+        "fill": "var(--chapter-paper)"
+      },
+      "texture": {
+        "color": "var(--chapter-paper-grain)",
+        "opacity": "var(--chapter-paper-grain-opacity)",
+        "frequency": 0.19
+      },
+      "style": {
+        "padding": "0.66em max(0.9em, 5.5%)",
+        "fontSize": "clamp(0.875rem, 1.9vw, 1.0625rem)",
+        "fontWeight": "500",
+        "letterSpacing": "0.015em",
+        "lineHeight": "1.25",
+        "color": "var(--chapter-dialogue-ink)"
+      }
+    }
+  ],
+  "beat-14": []
+}

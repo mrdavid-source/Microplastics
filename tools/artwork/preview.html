@@ -1,0 +1,50 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MICROPLASTICS artwork decomposition review</title>
+<style>
+  body { background: #242424; color: #eee; margin: 1rem auto; max-width: 1200px; padding: 0 1rem; font: 16px system-ui; }
+  a { color: inherit; }
+  .stage { aspect-ratio: __WIDTH__ / __HEIGHT__; overflow: hidden; position: relative; }
+  .stage img { position: absolute; inset: 0; display: block; width: 100%; }
+  label { display: inline-block; margin: .75rem 1rem .75rem 0; }
+  img[hidden] { display: none; }
+</style>
+<h1>Artwork decomposition review</h1>
+<p>The centre position is the aligned composite. The default range is the provisional review limit.</p>
+<label>Horizontal foreground offset <input id="offset" type="range" min="-__LIMIT__" max="__LIMIT__" step="1" value="0">
+  <output id="distance" for="offset">0 source px</output></label>
+<label><input id="stress" type="checkbox"> Inspect larger offsets</label>
+<label><input id="background" type="checkbox"> Inspect background alone</label>
+<div class="stage">
+__LAYERS__
+</div>
+<p><a href="inspection.png">Mask and reconstruction inspection</a> · <a href="comparison.png">Original and composite comparison</a></p>
+<script>
+  const offset = document.getElementById('offset')
+  const stress = document.getElementById('stress')
+  const distance = document.getElementById('distance')
+  const background = document.getElementById('background')
+  const layers = Array.from(document.querySelectorAll('.stage img'))
+  const limit = __LIMIT__
+  const width = __WIDTH__
+  function draw() {
+    const value = Number(offset.value)
+    distance.textContent = value + ' source px'
+    for (const [index, layer] of layers.entries()) {
+      const motion = Math.sign(value) * Math.round(Math.abs(value) * Number(layer.dataset.depth))
+      layer.style.transform = 'translateX(' + (motion / width * 100) + '%)'
+      layer.hidden = background.checked && index !== 0
+    }
+  }
+  offset.addEventListener('input', draw)
+  stress.addEventListener('change', () => {
+    const limitNow = stress.checked ? 54 : limit
+    offset.min = -limitNow
+    offset.max = limitNow
+    offset.value = Math.min(limitNow, Math.max(-limitNow, Number(offset.value)))
+    draw()
+  })
+  background.addEventListener('change', draw)
+  draw()
+</script>

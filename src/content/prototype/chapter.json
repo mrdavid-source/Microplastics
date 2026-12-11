@@ -1,0 +1,270 @@
+{
+  "scenes": [
+    {
+      "beats": [
+        {
+          "id": "beat-1",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-001.png",
+            "alt": "M and Obiora face each other across a café table.",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 2172,
+            "intrinsicHeight": 724
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-2",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-002.png",
+            "alt": "Chapter 1, panel 002",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1672,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-3",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-003.png",
+            "alt": "Chapter 1, panel 003",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1672,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-4",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-004.png",
+            "alt": "Chapter 1, panel 004",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1672,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-5",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-005.png",
+            "alt": "Chapter 1, panel 005",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1671,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-6",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-006.png",
+            "alt": "Chapter 1, panel 006",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1671,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-7",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-007.png",
+            "alt": "Chapter 1, panel 007",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-8",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-008.png",
+            "alt": "Chapter 1, panel 008",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-9",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-009.png",
+            "alt": "Chapter 1, panel 009",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 942
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-10",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-010.png",
+            "alt": "Chapter 1, panel 010",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1672,
+            "intrinsicHeight": 941
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-11",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-011.png",
+            "alt": "Chapter 1, panel 011",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 942
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-12",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-012.png",
+            "alt": "Chapter 1, panel 012",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 942
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-13",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-013.png",
+            "alt": "Chapter 1, panel 013",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 942
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-14",
+          "illustration": {
+            "src": "illustrations/prototype/chapter-01-panel-014.png",
+            "alt": "Chapter 1, panel 014",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 1670,
+            "intrinsicHeight": 942
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+artwork-output/
+.vercel/
+tools/artwork/.runtime/
+tools/artwork/models/
+tools/artwork/__pycache__/

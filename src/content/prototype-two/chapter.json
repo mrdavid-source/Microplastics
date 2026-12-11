@@ -1,0 +1,42 @@
+{
+  "scenes": [
+    {
+      "beats": [
+        {
+          "id": "beat-4",
+          "illustration": {
+            "src": "illustrations/prototype-two/beat-4.png",
+            "alt": "Neutral placeholder 4",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 640,
+            "intrinsicHeight": 360
+          }
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "id": "beat-5",
+          "illustration": {
+            "src": "illustrations/prototype-two/beat-5.png",
+            "alt": "Neutral placeholder 5",
+            "x": 10,
+            "width": 80,
+            "wide": {
+              "x": 27,
+              "width": 46
+            },
+            "intrinsicWidth": 640,
+            "intrinsicHeight": 360
+          }
+        }
+      ]
+    }
+  ]
+}

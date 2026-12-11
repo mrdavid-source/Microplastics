@@ -1,0 +1,64 @@
+{
+  "sourceSha256": "dea5a49e24bbc58d01d4bb8d2576008b92a2e602b1d2c2c7f031d76352eadead",
+  "width": 2172,
+  "height": 724,
+  "safeTravelPx": 5,
+  "layers": [
+    {
+      "id": "background",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        2172,
+        724
+      ],
+      "assets": {
+        "mobile": "background-mobile.webp",
+        "full": "background-full.webp"
+      }
+    },
+    {
+      "id": "obiora",
+      "z": 0.47,
+      "bounds": [
+        1137,
+        60,
+        2153,
+        724
+      ],
+      "assets": {
+        "mobile": "obiora-mobile.webp",
+        "full": "obiora-full.webp"
+      }
+    },
+    {
+      "id": "ms",
+      "z": 0.64,
+      "bounds": [
+        206,
+        71,
+        924,
+        724
+      ],
+      "assets": {
+        "mobile": "ms-mobile.webp",
+        "full": "ms-full.webp"
+      }
+    },
+    {
+      "id": "foreground",
+      "z": 1,
+      "bounds": [
+        518,
+        442,
+        1934,
+        724
+      ],
+      "assets": {
+        "mobile": "foreground-mobile.webp",
+        "full": "foreground-full.webp"
+      }
+    }
+  ]
+}
